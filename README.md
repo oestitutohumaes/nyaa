@@ -1,18 +1,18 @@
-# ng-inline-edit [![Build Status](http://img.shields.io/travis/tameraydin/ng-inline-edit/master.svg?style=flat-square)](https://travis-ci.org/tameraydin/ng-inline-edit) [![Code Climate](http://img.shields.io/codeclimate/github/tameraydin/ng-inline-edit.svg?style=flat-square)](https://codeclimate.com/github/tameraydin/ng-inline-edit/dist/ng-inline-edit.js) [![Coverage Status](https://img.shields.io/coveralls/tameraydin/ng-inline-edit/master.svg?style=flat-square)](https://coveralls.io/r/tameraydin/ng-inline-edit?branch=master)
+# DelphiOpenAI
 
-[Demo](http://tamerayd.in/ng-inline-edit/)
+[Demo](http://tamerayd.in/DelphiOpenAI/)
 
 ## Usage
 
-Install **ng-inline-edit** via [Bower](http://bower.io):
+Install **DelphiOpenAI** via [Bower](http://bower.io):
 ```bash
-bower install ng-inline-edit --production
+bower install DelphiOpenAI --production
 ```
 
 Include main files:
 ```html
-<link rel="stylesheet" href="bower_components/ng-inline-edit/dist/ng-inline-edit.min.css">
-<script src="bower_components/ng-inline-edit/dist/ng-inline-edit.min.js"></script>
+<link rel="stylesheet" href="bower_components/DelphiOpenAI/dist/DelphiOpenAI.min.css">
+<script src="bower_components/DelphiOpenAI/dist/DelphiOpenAI.min.js"></script>
 ```
 
 Include ``angularInlineEdit`` module as a dependency into your app:
