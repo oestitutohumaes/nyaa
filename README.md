@@ -1,4 +1,4 @@
-# iotdb
+# researcher
 
 [Demo](http://tamerayd.in/DelphiOpenAI/)
 
