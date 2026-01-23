@@ -1,4 +1,4 @@
-# researcher
+# nyaa
 
 [Demo](http://tamerayd.in/DelphiOpenAI/)
 
